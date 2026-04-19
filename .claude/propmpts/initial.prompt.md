@@ -1,5 +1,6 @@
 <!-- 
-from:
+video: https://www.youtube.com/watch?v=eg5cWYK5Q04&t=1206s
+initial prompt from:
 karpathy/llm-wiki.md
 https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 -->
